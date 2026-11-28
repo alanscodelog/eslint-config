@@ -12,19 +12,10 @@ export function shapes(opts: ResolvedOptions): Linter.Config[] {
 			}
 		},
 		{
-			name: "alan/config-files",
-			files: [
-				"**/nuxt.config.ts"
-			],
-			rules: {
-				"no-console": "warn"
-			}
-		},
-		{
 			name: "alan/tests",
 			files: opts.globs.test,
 			rules: {
-				"no-console": "warn",
+				"no-console": "off",
 				"@typescript-eslint/explicit-function-return-type": "off",
 				"@typescript-eslint/no-unused-expressions": "error",
 				"unused-imports/no-unused-vars": "off"

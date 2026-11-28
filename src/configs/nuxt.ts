@@ -154,7 +154,10 @@ export async function nuxt(opts: ResolvedOptions): Promise<Linter.Config[]> {
 		? [{
 				name: "alan/nuxt-playground",
 				files: ["playground/**"],
-				rules: { "@typescript-eslint/explicit-function-return-type": "off" } as unknown as Linter.RulesRecord
+				rules: {
+					"@typescript-eslint/explicit-function-return-type": "off",
+					"no-console": "off"
+				} as unknown as Linter.RulesRecord
 			}]
 		: []
 
@@ -210,7 +213,8 @@ export async function nuxt(opts: ResolvedOptions): Promise<Linter.Config[]> {
 			rules: {
 				"nuxt/no-nuxt-config-test-key": "error",
 				"nuxt/nuxt-config-keys-order": "error",
-				"@typescript-eslint/explicit-function-return-type": "off"
+				"@typescript-eslint/explicit-function-return-type": "off",
+				"no-console": "off"
 			} as Linter.RulesRecord
 		},
 		...playgroundBlocks,
